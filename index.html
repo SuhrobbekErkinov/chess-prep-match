@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black Match Prep — suhrobbek_erkinov vs 82163ff (5+5)</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">♞</div>
+        <div>
+          <div class="brand-title">Match Prep War Room — Playing Black vs <span style="color:#fbbf24">82163ff</span></div>
+          <div class="brand-sub">
+            <span class="pill pill-dark">suhrobbek_erkinov (Black)</span>
+            <span class="pill pill-green">5+5 Format</span>
+            <span>21/21 White Games Scouted · Stockfish 19 Verified</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="countdown-box">
+          <span style="color:var(--text-muted)">Match 10:30 PM:</span>
+          <span class="countdown-time" id="countdown-timer">--:--:--</span>
+        </div>
+        <div class="readiness-box">
+          <span style="color:var(--text-muted)">Prep Readiness:</span>
+          <div class="readiness-bar"><div class="readiness-fill" id="readiness-fill"></div></div>
+          <strong id="readiness-text">0/16</strong>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav-wrap" role="tablist">
+      <button class="nav-tab active" data-tab="scout" role="tab">1. Scouting Report</button>
+      <button class="nav-tab" data-tab="repertoire" role="tab">2. Repertoire Lab <span class="nav-badge">6 Lessons</span></button>
+      <button class="nav-tab" data-tab="drills" role="tab">3. Opening Drills <span class="nav-badge" id="badge-drills">0/8</span></button>
+      <button class="nav-tab" data-tab="puzzles" role="tab">4. Punish Blunders <span class="nav-badge" id="badge-puzzles">0/8</span></button>
+      <button class="nav-tab" data-tab="games" role="tab">5. 21 Games &amp; 5+5 Spar Bot</button>
+    </nav>
+  </header>
+
+  <main class="main">
+    <!-- ==================== TAB 1: SCOUTING REPORT ==================== -->
+    <section id="tab-scout" class="tab-panel active">
+      <div class="stack">
+        <div class="hero-banner">
+          <div>
+            <div class="hero-kicker">Verified Matchup Edge · 100% of Opponent's White Games Analyzed</div>
+            <h1 class="hero-h1">You Are the Stronger Player in 5+5 — Beat Her Autopilot Shell, Then Crush Her Middlegame</h1>
+            <p class="hero-desc">
+              <strong>82163ff</strong> opens <strong>1.d4 → 2.c4 → 3.e3</strong> on pure muscle memory (~2s/move), locking her own c1 bishop inside in <strong>21 out of 21 White games</strong>.
+              Once she reaches moves 11–25, her accuracy collapses from 29 CPL to <strong>80+ CPL</strong>—she fell into losing positions (-2.0 or worse) in <strong>13 of 21 White games (62%)</strong>!
+              In <strong>5+5</strong>, your 1653 Rapid strength dominates and her 5+0 flagging wins vanish.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary" data-goto="repertoire">Start Visual Repertoire Lab →</button>
+              <button class="btn btn-gold" data-goto="drills">Jump to Opening Drills</button>
+              <button class="btn btn-secondary" data-goto="puzzles">Solve Her 8 Real Blunders</button>
+            </div>
+          </div>
+
+          <div class="matchup-box">
+            <div style="font-size:12px;font-weight:700;color:var(--text-muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.06em;">Tale of the Tape (5+5)</div>
+            <div class="matchup-row">
+              <span>Your Rapid Rating (True Strength)</span>
+              <span class="matchup-val" style="color:#4ade80">1653 (65% Win Rate)</span>
+            </div>
+            <div class="matchup-row">
+              <span>Your Tactics / Puzzle Rush</span>
+              <span class="matchup-val" style="color:#4ade80">1658 / 25</span>
+            </div>
+            <div class="matchup-row">
+              <span>Her Blitz Rating (41 games)</span>
+              <span class="matchup-val" style="color:#fbbf24">1076 (26W–15L)</span>
+            </div>
+            <div class="matchup-row">
+              <span>Her White Record (21 games)</span>
+              <span class="matchup-val">14W–7L (6 wins saved from -2+)</span>
+            </div>
+            <div class="matchup-row">
+              <span>Why Your Blitz Was Lower (1026)</span>
+              <span class="matchup-val" style="color:#7dd3fc">34% losses = 3+2 timeouts!</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-grid-4" id="scout-kpis"></div>
+
+        <div class="section-grid-2">
+          <div class="card">
+            <div class="card-title">
+              <span>Her 100% Mechanical White Blueprint</span>
+              <span class="pill pill-gold">21 White Games</span>
+            </div>
+            <div id="scout-habits"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-title">
+              <span>The Signature Cliff: Opening Autopilot vs Middlegame Collapse</span>
+              <span class="pill pill-red">Stockfish 19 Audit</span>
+            </div>
+            <div class="cpl-compare">
+              <div class="cpl-box">
+                <div style="font-size:12px;color:var(--text-muted)">Moves 1–10 (Autopilot)</div>
+                <div class="cpl-num" style="color:#fbbf24" id="cpl-open">29</div>
+                <div style="font-size:11.5px;color:var(--text-dim)">Avg CPL · ~2.0 sec/move</div>
+              </div>
+              <div class="cpl-arrow">→ 2.8×</div>
+              <div class="cpl-box" style="border-color:rgba(239,68,68,0.4);background:rgba(239,68,68,0.08)">
+                <div style="font-size:12px;color:#fca5a5">Moves 11–25 (Real Chess)</div>
+                <div class="cpl-num" style="color:#f87171" id="cpl-mid">80</div>
+                <div style="font-size:11.5px;color:#fca5a5">Avg CPL · Frequent -3 to -M1 blunders</div>
+              </div>
+            </div>
+            <div style="font-size:13px;color:var(--text-muted);margin-bottom:14px;">
+              <strong>What this means for tonight:</strong> Do NOT try to win in 6 moves with shaky gambits. Play a rock-solid, active opening for 10 moves (Active Slav or Upgraded QGA), keep your king safe, and watch her drop a decisive tactic between moves 12 and 22!
+            </div>
+            <div style="font-size:12.5px;font-weight:700;margin-bottom:8px;color:#fff">Her 4 Recurring Tactical Blindspots (Verified in Real Games):</div>
+            <div class="section-grid-2" style="gap:8px;">
+              <div class="rule-card warn">
+                <div class="rule-title">1. h2 Kingside Battery</div>
+                <div class="rule-body">Mated directly by <code>...Qxh2#</code> in BOTH W#12 and W#18 (6 days ago!), plus crushed on h2 in W#14.</div>
+              </div>
+              <div class="rule-card gold">
+                <div class="rule-title">2. Long Diagonals &amp; Skewers</div>
+                <div class="rule-body">Hung rook to <code>Bxa1</code> (W#06), walked into <code>Ba6</code> Q+R skewer (W#13), collapsed on a8–h1 in W#20.</div>
+              </div>
+              <div class="rule-card blue">
+                <div class="rule-title">3. Loose Pieces &amp; Forks</div>
+                <div class="rule-body">Allowed <code>Ne2+</code> queen fork (W#08), dropped loose <code>c2</code> bishop (W#02), hung <code>d3</code> bishop after 50s think (W#19).</div>
+              </div>
+              <div class="rule-card">
+                <div class="rule-title">4. Back-Rank Blindness</div>
+                <div class="rule-body">Checkmated on the 1st rank in BOTH W#02 (<code>Rxd1#</code>) and W#08 (<code>Qxe1#</code>). Always check back rank!</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-title">
+            <span>Tonight's 5+5 Match-Day Gameplan (4 Golden Rules)</span>
+            <span class="pill pill-green">Print / Memorize Before 10:30 PM</span>
+          </div>
+          <div class="section-grid-4">
+            <div class="rule-card">
+              <div class="rule-title">Rule 1: Play Slow vs Her Fast</div>
+              <div class="rule-body">She blitzes moves 1–10 in ~2s/move. You have <strong>+5s every move</strong>! Take 5–10s on any surprise and never play on impulse.</div>
+            </div>
+            <div class="rule-card gold">
+              <div class="rule-title">Rule 2: Active Slav (#1 Choice)</div>
+              <div class="rule-body">Play <strong>1...d5 → 2...c6 → 3...Bf5!</strong> before <code>...e6</code>. Her c1 bishop is trapped; your bishop dominates and sets up <code>Bd6 + Qc7</code> aimed at <code>h2</code>.</div>
+            </div>
+            <div class="rule-card warn">
+              <div class="rule-title">Rule 3: Kill Her ONLY Trap</div>
+              <div class="rule-body">If you choose your familiar QGA (<code>2...dxc4</code>), play <strong>...e6 + ...c5!</strong> NEVER push <code>...e5??</code> early or she plays <code>Qb3 + Bxf7+</code> (W#01 &amp; W#16).</div>
+            </div>
+            <div class="rule-card blue">
+              <div class="rule-title">Rule 4: Check CCT Every Move 11+</div>
+              <div class="rule-body">Starting move 11, scan <strong>Checks, Captures, Threats</strong> (especially <code>h2</code>, long diagonals, forks, back rank). Her tactical gift WILL arrive.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: REPERTOIRE LAB ==================== -->
+    <section id="tab-repertoire" class="tab-panel">
+      <div class="workspace-layout">
+        <div class="stack" style="gap:10px;">
+          <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-muted)">6 Tailored Black Chapters</div>
+          <div class="sidebar-list" id="rep-chapter-list"></div>
+        </div>
+
+        <div class="board-col">
+          <div class="board-player-bar">
+            <div class="player-tag"><span class="color-swatch w"></span> <span>82163ff (White · Autopilot 1.d4)</span></div>
+            <span class="pill pill-gold" id="rep-eval-tag">Equal</span>
+          </div>
+
+          <div class="cb-host" id="rep-board"></div>
+
+          <div class="board-player-bar">
+            <div class="player-tag"><span class="color-swatch b"></span> <span>suhrobbek_erkinov (Black — You)</span></div>
+            <div class="legend-row">
+              <span><span class="legend-dot" style="background:#22c55e"></span>Your Move</span>
+              <span><span class="legend-dot" style="background:#f59e0b"></span>Target</span>
+              <span><span class="legend-dot" style="background:#ef4444"></span>Her Threat</span>
+            </div>
+          </div>
+
+          <div class="board-controls">
+            <div class="ctrl-group">
+              <button class="btn btn-secondary btn-sm" id="rep-first" title="First move">⏮</button>
+              <button class="btn btn-secondary btn-sm" id="rep-prev" title="Previous (Left Arrow)">◀ Prev</button>
+              <button class="btn btn-primary btn-sm" id="rep-next" title="Next (Right Arrow)">Next ▶</button>
+              <button class="btn btn-secondary btn-sm" id="rep-last" title="Last move">⏭</button>
+            </div>
+            <div class="ctrl-group">
+              <button class="btn btn-secondary btn-sm" id="rep-flip">⇅ Flip</button>
+              <button class="btn btn-gold btn-sm" id="rep-sandbox-btn">Try Moves</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack" style="gap:12px;">
+          <div class="card">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px;">
+              <span class="pill pill-green" id="rep-badge">CHAPTER</span>
+              <span style="font-size:12px;color:var(--text-muted)" id="rep-progress">Step 0 / 0</span>
+            </div>
+            <h2 style="margin:0 0 6px 0;font-size:18px" id="rep-title"></h2>
+            <p style="margin:0 0 12px 0;font-size:12.5px;color:var(--text-muted)" id="rep-summary"></p>
+
+            <div class="coach-box">
+              <div class="coach-step-title" id="rep-step-title"></div>
+              <div class="coach-step-text" id="rep-step-text"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title" style="margin-bottom:8px;">
+              <span>Move Sequence</span>
+              <span style="font-size:11.5px;color:var(--text-dim)">Keys: <span class="kbd">←</span> <span class="kbd">→</span> <span class="kbd">F</span></span>
+            </div>
+            <div class="moves-flow" id="rep-moves"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: OPENING DRILLS ==================== -->
+    <section id="tab-drills" class="tab-panel">
+      <div class="workspace-layout">
+        <div class="stack" style="gap:10px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-muted)">8 Active Recall Drills</span>
+            <button class="btn btn-secondary btn-sm" id="drill-reset-all" style="font-size:11px;padding:4px 8px;">Reset Progress</button>
+          </div>
+          <div class="sidebar-list" id="drill-list"></div>
+        </div>
+
+        <div class="board-col">
+          <div class="board-player-bar">
+            <div class="player-tag"><span class="color-swatch w"></span> <span>82163ff Bot (Plays Her Exact Moves)</span></div>
+            <span class="pill pill-blue" id="drill-turn-pill">Your Move (Black)</span>
+          </div>
+
+          <div class="cb-host" id="drill-board"></div>
+
+          <div class="board-player-bar">
+            <div class="player-tag"><span class="color-swatch b"></span> <span>You (Play Black — Click or Drag!)</span></div>
+            <span style="font-size:12px;color:var(--text-muted)" id="drill-step-counter">Move 0 / 0</span>
+          </div>
+
+          <div class="board-controls">
+            <div class="ctrl-group">
+              <button class="btn btn-secondary btn-sm" id="drill-restart">↻ Restart Drill</button>
+              <button class="btn btn-gold btn-sm" id="drill-hint">💡 Hint</button>
+              <button class="btn btn-secondary btn-sm" id="drill-show">Show Move</button>
+            </div>
+            <div class="ctrl-group">
+              <button class="btn btn-secondary btn-sm" id="drill-flip">⇅ Flip</button>
+              <button class="btn btn-primary btn-sm" id="drill-next">Next Drill →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack" style="gap:12px;">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <span class="pill pill-green" id="drill-cat">SLAV</span>
+              <span class="pill pill-dark" id="drill-diff">Core</span>
+            </div>
+            <h2 style="margin:0 0 6px 0;font-size:18px" id="drill-title"></h2>
+            <p style="margin:0 0 12px 0;font-size:13px;color:var(--text-muted)" id="drill-desc"></p>
+            <div class="feedback-banner info" id="drill-feedback">
+              Make Black's move directly on the board! Click a piece or drag it.
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title" style="margin-bottom:8px;">
+              <span>Line Played So Far</span>
+              <span style="font-size:12px;color:var(--text-muted)" id="drill-mistakes">Mistakes: 0</span>
+            </div>
+            <div class="moves-flow" id="drill-moves"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: PUNISH BLUNDERS (PUZZLES) ==================== -->
+    <section id="tab-puzzles" class="tab-panel">
+      <div class="workspace-layout">
+        <div class="stack" style="gap:10px;">
+          <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--text-muted)">8 Real Positions From 82163ff's Games</div>
+          <div class="sidebar-list" id="puzzle-list"></div>
+        </div>
+
+        <div class="board-col">
+          <div class="board-player-bar">
+            <div class="player-tag"><span class="color-swatch w"></span> <span>82163ff Just Played: <strong style="color:#f87171" id="puz-opp-move">—</strong></span></div>
+            <span class="pill pill-red" id="puz-blindspot">Blindspot</span>
+          </div>
+
+          <div class="cb-host" id="puzzle-board"></div>
+
+          <div class="board-player-bar">
+            <div class="player-tag"><span class="color-swatch b"></span> <span>Black to Move — Find the Punishment!</span></div>
+            <span style="font-size:12px;color:var(--text-muted)" id="puz-step-info">1 move</span>
+          </div>
+
+          <div class="board-controls">
+            <div class="ctrl-group">
+              <button class="btn btn-secondary btn-sm" id="puz-retry">↻ Retry</button>
+              <button class="btn btn-gold btn-sm" id="puz-hint">💡 Hint</button>
+              <button class="btn btn-secondary btn-sm" id="puz-solve">Show Solution</button>
+            </div>
+            <div class="ctrl-group">
+              <button class="btn btn-secondary btn-sm" id="puz-flip">⇅ Flip</button>
+              <button class="btn btn-primary btn-sm" id="puz-next">Next Puzzle →</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack" style="gap:12px;">
+          <div class="card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+              <span class="pill pill-gold" id="puz-game-label">Game W#18</span>
+              <a id="puz-game-link" href="#" target="_blank" rel="noopener" style="font-size:12px;color:var(--blue);text-decoration:none;display:none;">View on Chess.com ↗</a>
+            </div>
+            <h2 style="margin:0 0 8px 0;font-size:18px" id="puz-title"></h2>
+            <p style="margin:0 0 12px 0;font-size:13.5px;color:#cdd6e4" id="puz-prompt"></p>
+            <div class="feedback-banner info" id="puz-feedback">
+              Black to move! Play the winning tactic on the board.
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-title" style="margin-bottom:6px;">Why This Happens Against Her</div>
+            <p style="margin:0;font-size:13px;color:var(--text-muted)" id="puz-eval-note">
+              Solve the puzzle to reveal the Stockfish 19 note and full takeaway!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: 21 GAMES + 5+5 SPARRING BOT ==================== -->
+    <section id="tab-games" class="tab-panel">
+      <div class="subtab-bar">
+        <button class="subtab-btn active" data-subtab="explorer">Explorer: All 21 White Games (Stockfish + Clocks)</button>
+        <button class="subtab-btn" data-subtab="spar">⚔ Practice Match: 5+5 Sparring vs 82163ff Bot</button>
+      </div>
+
+      <!-- Subtab A: 21 Games Explorer -->
+      <div id="subtab-explorer">
+        <div class="workspace-layout">
+          <div class="stack" style="gap:8px;">
+            <div class="filter-row" id="game-filters">
+              <button class="filter-btn active" data-filter="all">All (21)</button>
+              <button class="filter-btn" data-filter="loss">Losses (7)</button>
+              <button class="filter-btn" data-filter="saved">Saved from Lost (6)</button>
+              <button class="filter-btn" data-filter="slav_qgd">Slav / QGD</button>
+              <button class="filter-btn" data-filter="qga">QGA (5)</button>
+            </div>
+            <div class="sidebar-list" id="game-list"></div>
+          </div>
+
+          <div class="board-col">
+            <div class="board-player-bar">
+              <div class="player-tag"><span class="color-swatch w"></span> <span id="exp-white-lbl">82163ff</span></div>
+              <span class="clock-pill" id="exp-w-clk">5:00</span>
+            </div>
+
+            <div class="board-stage">
+              <div class="eval-bar-outer" title="Stockfish 19 Evaluation">
+                <div class="eval-bar-label top" id="exp-eval-top"></div>
+                <div style="flex:1"></div>
+                <div class="eval-bar-white" id="exp-eval-fill" style="height:50%"></div>
+                <div class="eval-bar-label bot" id="exp-eval-bot">0.0</div>
+              </div>
+              <div class="cb-host" id="exp-board"></div>
+            </div>
+
+            <div class="board-player-bar">
+              <div class="player-tag"><span class="color-swatch b"></span> <span id="exp-black-lbl">Opponent</span></div>
+              <span class="clock-pill" id="exp-b-clk">5:00</span>
+            </div>
+
+            <div class="board-controls">
+              <div class="ctrl-group">
+                <button class="btn btn-secondary btn-sm" id="exp-first">⏮</button>
+                <button class="btn btn-secondary btn-sm" id="exp-prev">◀</button>
+                <button class="btn btn-primary btn-sm" id="exp-next">▶</button>
+                <button class="btn btn-secondary btn-sm" id="exp-last">⏭</button>
+              </div>
+              <div class="ctrl-group">
+                <button class="btn btn-gold btn-sm" id="exp-jump-blunder">⚡ Next White Blunder</button>
+                <button class="btn btn-secondary btn-sm" id="exp-flip">⇅ Flip</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack" style="gap:12px;">
+            <div class="card">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+                <span class="pill pill-dark" id="exp-result-pill">—</span>
+                <a id="exp-url" href="#" target="_blank" rel="noopener" style="font-size:12px;color:var(--blue);text-decoration:none;">Open on Chess.com ↗</a>
+              </div>
+              <h3 style="margin:0 0 6px 0;font-size:16px" id="exp-opening">—</h3>
+              <p style="margin:0 0 10px 0;font-size:13px;color:#cdd6e4" id="exp-note"></p>
+              <div id="exp-move-insight" class="feedback-banner info" style="font-size:12.5px;">Select any move or click the eval chart below.</div>
+            </div>
+
+            <div class="card">
+              <div class="card-title" style="margin-bottom:6px;">
+                <span>Stockfish 19 Eval Graph (Click to Jump)</span>
+                <span style="font-size:11px;color:var(--text-dim)">Below midline = Black winning</span>
+              </div>
+              <div class="spark-wrap">
+                <svg class="spark-svg" id="exp-spark" viewBox="0 0 360 78" preserveAspectRatio="none"></svg>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-title" style="margin-bottom:8px;">
+                <span>Game Moves (<span style="color:#f87171">??</span> = Blunder ≥250cp)</span>
+                <span style="font-size:11.5px;color:var(--text-muted)" id="exp-cpl-tag"></span>
+              </div>
+              <div class="moves-flow" id="exp-moves"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtab B: 5+5 Sparring Bot -->
+      <div id="subtab-spar" style="display:none;">
+        <div class="workspace-2col">
+          <div class="board-col">
+            <div class="board-player-bar">
+              <div class="player-tag"><span class="color-swatch w"></span> <span>82163ff Sim (Her Real Book + Stockfish 19)</span></div>
+              <span class="clock-pill" id="spar-w-clk">5:00</span>
+            </div>
+
+            <div class="board-stage">
+              <div class="eval-bar-outer" id="spar-eval-outer" title="Live Stockfish Eval (toggleable)">
+                <div class="eval-bar-label top" id="spar-eval-top"></div>
+                <div style="flex:1"></div>
+                <div class="eval-bar-white" id="spar-eval-fill" style="height:50%"></div>
+                <div class="eval-bar-label bot" id="spar-eval-bot">0.0</div>
+              </div>
+              <div class="cb-host" id="spar-board"></div>
+            </div>
+
+            <div class="board-player-bar">
+              <div class="player-tag"><span class="color-swatch b"></span> <span>suhrobbek_erkinov (Black — You)</span></div>
+              <span class="clock-pill" id="spar-b-clk">5:00</span>
+            </div>
+
+            <div class="board-controls">
+              <div class="ctrl-group">
+                <button class="btn btn-primary btn-sm" id="spar-new">▶ New 5+5 Match</button>
+                <button class="btn btn-secondary btn-sm" id="spar-undo">↶ Takeback</button>
+                <button class="btn btn-gold btn-sm" id="spar-hint-btn">💡 Coach Hint</button>
+              </div>
+              <div class="ctrl-group">
+                <button class="btn btn-secondary btn-sm" id="spar-eval-toggle">Hide Eval</button>
+                <button class="btn btn-secondary btn-sm" id="spar-flip">⇅ Flip</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack" style="gap:14px;">
+            <div class="card">
+              <div class="card-title">
+                <span>Live 5+5 Sparring vs 82163ff Simulation</span>
+                <span class="pill pill-green" id="spar-engine-status">Loading Stockfish 19...</span>
+              </div>
+              <p style="margin:0 0 12px 0;font-size:13px;color:var(--text-muted)">
+                For moves 1–8, the bot plays directly from <strong>82163ff's actual Chess.com White move frequencies</strong> (1.d4 → 2.c4 → 3.e3, cxd5, Bxc4, even Qb3 if you slip!). Once out of her book, local <strong>Stockfish 19 Lite</strong> takes over at your chosen strength—with a real <strong>5+5 increment clock</strong>!
+              </p>
+
+              <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+                <label style="font-size:12px;color:var(--text-muted);display:flex;align-items:center;gap:6px;">
+                  Bot Strength:
+                  <select id="spar-level" style="background:var(--surface-2);color:var(--text);border:1px solid var(--border-strong);border-radius:6px;padding:5px 8px;font-size:12.5px;">
+                    <option value="sim" selected>Realistic 82163ff (~1150 Elo + Book)</option>
+                    <option value="hard">Harder Warmup (~1450 Elo + Book)</option>
+                    <option value="tough">Tough Stress Test (~1700 Elo + Book)</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="feedback-banner info" id="spar-status">
+                Click <strong>New 5+5 Match</strong> to have 82163ff play 1.d4 and start the clock!
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-title" style="margin-bottom:8px;">
+                <span>Sparring Moves</span>
+                <span style="font-size:12px;color:var(--text-muted)" id="spar-book-tag">Opening Book: 122 positions</span>
+              </div>
+              <div class="moves-flow" id="spar-moves"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-title" style="margin-bottom:6px;">Quick Match Checklist While Sparring</div>
+              <ul style="margin:0;padding-left:18px;font-size:12.5px;color:var(--text-muted);line-height:1.65;">
+                <li>Play <strong>1...d5 → 2...c6 → ...Bf5!</strong> (Active Slav) OR <strong>2...dxc4 → ...e6 → ...c5!</strong> (Upgraded QGA).</li>
+                <li>Watch your clock: aim to keep <strong>3:30+</strong> on the clock after move 15 while using the +5s increment calmly!</li>
+                <li>Before every middlegame move, scan: <strong>h2 battery</strong>, <strong>long diagonals</strong>, <strong>forks</strong>, and <strong>back rank</strong>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
